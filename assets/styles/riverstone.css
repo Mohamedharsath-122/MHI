@@ -1,0 +1,107 @@
+/* __V3D_TEMPLATE__ - template-based file; delete this line to prevent this file from being updated */
+
+body {
+    margin: 0px;
+    overflow: hidden;
+}
+
+noscript {
+    display: block;
+    text-align: center;
+    padding-top: 100px;
+    font-size: 20px;
+}
+
+.v3d-container {
+    position: absolute;
+    top: 0px;
+    left: 280px;
+    right: 0px;
+    height: 100%;
+}
+
+.fullscreen-button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    background-size: 100% 100%;
+    display: none;
+    z-index: 1;
+}
+
+.fullscreen-open {
+    background-image: url('media/fullscreen_open.svg');
+}
+
+.fullscreen-close {
+    background-image: url('media/fullscreen_close.svg');
+}
+
+/* removes tap blinking on ios devices */
+* { -webkit-tap-highlight-color:rgba(0,0,0,0); }
+
+/* Menu Panel Styles - MHI Corporate Identity */
+#menu-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 280px;
+    height: 100vh;
+    background: #002E5D; /* MHI Navy Blue */
+    padding: 0;
+    box-shadow: 3px 0 15px rgba(0,0,0,0.4);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.menu-header {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #E60012; /* MHI Red accent */
+    margin-bottom: 25px;
+}
+
+.menu-header .logo {
+    max-width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.menu-btn {
+    display: block;
+    width: calc(100% - 40px);
+    margin: 0 20px 12px 20px;
+    padding: 16px 24px;
+    background: #ffffff;
+    color: #002E5D; /* MHI Navy */
+    border: none;
+    border-left: 4px solid #E60012; /* MHI Red accent */
+    border-radius: 0;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: 'Arial', 'Helvetica Neue', sans-serif;
+    text-transform: capitalize;
+    letter-spacing: 1.2px;
+    text-align: left;
+    /* box-shadow: 0 2px 4px rgba(0,0,0,0.1); */
+}
+
+.menu-btn:hover {
+    background: #ffffff;
+    color: #002E5D;
+    border-left: 4px solid #E60012;
+    transform: translateX(8px);
+    /* box-shadow: 0 4px 12px rgba(0,46,93,0.3); */
+}
+
+.menu-btn:active {
+    transform: translateX(8px) scale(0.98);
+    /* box-shadow: 0 2px 6px rgba(0,46,93,0.2); */
+}
